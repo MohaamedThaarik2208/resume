@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mohaamed Thaarik S - Resume</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #e5e7eb;
+            padding: 30px;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        }
+
+        /* HEADER */
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+        }
+
+        .header-info h1 {
+            font-size: 32px;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .header-info h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        .contact {
+            line-height: 1.8;
+            color: #444;
+        }
+
+        /* SECTIONS */
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 21px;
+            color: #2563eb;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 7px;
+            margin-bottom: 15px;
+        }
+
+        .section p {
+            line-height: 1.7;
+            color: #444;
+        }
+
+        /* EDUCATION */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #eff6ff;
+            border: 1px solid #2563eb;
+            padding: 10px 20px;
+            border-radius: 5px;
+            color: #1d4ed8;
+            font-weight: bold;
+        }
+
+        /* PROJECTS */
+
+        .project {
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            color: #111827;
+            margin-bottom: 5px;
+        }
+
+        /* LIST */
+
+        ul {
+            margin-left: 25px;
+            line-height: 2;
+        }
+
+        /* PERSONAL DETAILS */
+
+        .personal-table td:first-child {
+            width: 35%;
+            font-weight: bold;
+        }
+
+        /* DECLARATION */
+
+        .declaration {
+            line-height: 1.7;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 35px;
+        }
+
+        /* PRINT BUTTON */
+
+        .print-btn {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .print-btn:hover {
+            background: #1d4ed8;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .resume {
+                padding: 20px;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .header-info h1 {
+                font-size: 25px;
+            }
+
+        }
+
+        /* PRINT */
+
+        @media print {
+
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .resume {
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .print-btn {
+                display: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<button class="print-btn" onclick="window.print()">
+    Print / Save as PDF
+</button>
+
+
+<div class="resume">
+
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <img src="Thaarik.jpeg"
+             alt="Profile Photo"
+             class="profile-img">
+
+        <div class="header-info">
+
+            <h1>MOHAAMED THAARIK S</h1>
+
+            <h3>MCA Student</h3>
+
+            <div class="contact">
+
+                <b>Email:</b>
+                mohaamedthaarik@gmail.com
+                <br>
+
+                <b>Phone:</b>
+                +91 6374019214
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CAREER OBJECTIVE -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            CAREER OBJECTIVE
+        </h2>
+
+        <p>
+            To obtain a responsible position where I can enhance
+            my technical skills, gain practical experience, and
+            contribute to the growth of the organization.
+        </p>
+
+    </div>
+
+
+    <!-- EDUCATION -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            EDUCATIONAL QUALIFICATION
+        </h2>
+
+        <table>
+
+            <tr>
+
+                <th>Course</th>
+
+                <th>Institution</th>
+
+                <th>Year</th>
+
+            </tr>
+
+            <tr>
+
+                <td>MCA</td>
+
+                <td>
+                    Pondicherry University
+                </td>
+
+                <td>
+                    2025 - 2027
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>BCA</td>
+
+                <td>
+                    Achariya Arts and Science College
+                </td>
+
+                <td>
+                    2022 - 2025
+                </td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            TECHNICAL SKILLS
+        </h2>
+
+        <div class="skills">
+
+            <div class="skill">
+                HTML
+            </div>
+
+            <div class="skill">
+                Python
+            </div>
+
+            <div class="skill">
+                UI/UX Design
+            </div>
+
+            <div class="skill">
+                MS Office
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PROJECTS -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            PROJECTS
+        </h2>
+
+
+        <div class="project">
+
+            <h3>
+                1. Online Resume Website
+            </h3>
+
+            <p>
+                Developed a personal resume website using HTML
+                and CSS to display personal information,
+                education, skills and projects.
+            </p>
+
+        </div>
+
+
+        <div class="project">
+
+            <h3>
+                2. Student Management System
+            </h3>
+
+            <p>
+                Developed a system for managing student
+                information and academic details.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- HOBBIES -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            HOBBIES
+        </h2>
+
+        <ul>
+
+            <li>Reading Books</li>
+
+            <li>Playing Cricket</li>
+
+            <li>Listening to Music</li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- PERSONAL DETAILS -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            PERSONAL DETAILS
+        </h2>
+
+        <table class="personal-table">
+
+            <tr>
+
+                <td>Name</td>
+
+                <td>
+                    Mohaamed Thaarik S
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>Date of Birth</td>
+
+                <td>
+                    22/08/2005
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>Nationality</td>
+
+                <td>
+                    Indian
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>Languages Known</td>
+
+                <td>
+                    English, Tamil
+                </td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <!-- DECLARATION -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            DECLARATION
+        </h2>
+
+        <p class="declaration">
+
+            I hereby declare that the above information is
+            true and correct to the best of my knowledge.
+
+        </p>
+
+        <p style="margin-top:25px;">
+            <b>Place:</b> ____________________
+        </p>
+
+
+        <div class="signature">
+
+            <b>Signature</b>
+
+            <br>
+
+            Mohaamed Thaarik S
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+</body>
+
+</html>
+
